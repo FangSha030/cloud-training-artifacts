@@ -1,0 +1,30 @@
+# Large artifacts: publish approved public files via Releases instead.
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.zst
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.r14part
+*.roresult
+outputs/
+checkpoints/
+results/
+artifacts/
+# Never commit credentials or local environment state.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+.venv/
+node_modules/
